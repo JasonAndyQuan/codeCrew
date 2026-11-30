@@ -29,6 +29,13 @@
       "when": 1795837017073,
       "tag": "0003_acoustic_havok",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1796015859703,
+      "tag": "0004_cleanup_legacy_demo_data",
+      "breakpoints": true
     }
   ]
 }
