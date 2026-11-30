@@ -2,7 +2,8 @@ import { env } from "cloudflare:workers";
 
 const SESSION_COOKIE = "codecrew_session";
 const SESSION_MAX_AGE_SECONDS = 60 * 60 * 24 * 7;
-const PASSWORD_ITERATIONS = 210_000;
+// The production Workers runtime supports PBKDF2 iteration counts up to 100,000.
+const PASSWORD_ITERATIONS = 100_000;
 
 export type AuthUser = {
   id: string;
